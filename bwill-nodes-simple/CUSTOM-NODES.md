@@ -12,5 +12,6 @@ n8n-01 (192.168.1.151) had empty `~/.n8n/nodes` — packages from npm, not the L
 | n8n-nodes-mishimoto | 0.1.2 |
 | n8n-nodes-attentive-api | 0.2.0 |
 | n8n-nodes-clicksend | 0.1.0 |
+| @weeumson/n8n-nodes-gather | 0.1.0 |
 
 Base image: `n8nio/n8n:2.46.6` → `local/n8n-custom:2.46.6`

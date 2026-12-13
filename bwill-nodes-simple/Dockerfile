@@ -16,7 +16,8 @@ RUN npm init -y \
       n8n-nodes-suitetalk-tba@0.1.1 \
       n8n-nodes-mishimoto@0.1.2 \
       n8n-nodes-attentive-api@0.2.0 \
-      n8n-nodes-clicksend@0.1.0
+      n8n-nodes-clicksend@0.1.0 \
+      @weeumson/n8n-nodes-gather@0.1.0
 
 FROM n8nio/n8n:${N8N_VERSION}
 USER root
